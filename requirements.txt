@@ -1,0 +1,6 @@
+langchain-core==1.9.7
+langchain-openai==1.8.11
+openai==3.76.1
+pydantic==2.14.4
+python-dotenv==1.2.2
+httpx[socks]==0.29.0
